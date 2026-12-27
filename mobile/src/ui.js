@@ -1,0 +1,39 @@
+import { Pressable, StyleSheet, Text } from "react-native";
+
+export function Button({ title, onPress, plain }) {
+  return (
+    <Pressable accessibilityRole="button" onPress={onPress} style={[s.button, plain && s.plain]}>
+      <Text style={[s.buttonText, plain && s.plainText]}>{title}</Text>
+    </Pressable>
+  );
+}
+
+export const s = StyleSheet.create({
+  screen: { flex: 1, backgroundColor: "#fbfdff" },
+  content: { padding: 20, gap: 12 },
+  title: { fontSize: 30, fontWeight: "700", color: "#1d2a4d" },
+  heading: { fontSize: 20, fontWeight: "600", color: "#1d2a4d" },
+  text: { fontSize: 16, color: "#1d2a4d" },
+  error: { fontSize: 16, color: "#c93636" },
+  bold: { fontWeight: "700" },
+  grow: { flex: 1 },
+  input: { borderWidth: 2, borderColor: "#1d2a4d", borderRadius: 4, padding: 10, fontSize: 16, color: "#1d2a4d", backgroundColor: "#fff" },
+  row: { flexDirection: "row", justifyContent: "space-between", alignItems: "center", gap: 8 },
+  button: { backgroundColor: "#1d2a4d", borderWidth: 2, borderColor: "#1d2a4d", borderRadius: 4, paddingVertical: 10, paddingHorizontal: 16, alignItems: "center" },
+  buttonText: { color: "#fff", fontSize: 16 },
+  plain: { backgroundColor: "#fbfdff" },
+  plainText: { color: "#1d2a4d" },
+  board: { width: "100%", maxWidth: 360, aspectRatio: 1, alignSelf: "center" },
+  boardRow: { flexDirection: "row" },
+  thin: { height: 10 }, tall: { flex: 1 },
+  narrow: { width: 10 }, wide: { flex: 1 },
+  dot: { backgroundColor: "#1d2a4d", borderRadius: 8 },
+  center: { alignItems: "center", justifyContent: "center" },
+  line: { backgroundColor: "#dbe3f3", borderRadius: 3 },
+  lineX: { backgroundColor: "#c9342b" }, lineO: { backgroundColor: "#2453c9" },
+  mark: { fontSize: 16, fontWeight: "700" },
+  x: { color: "#c93636" },
+  o: { color: "#2453c9" },
+  item: { flexDirection: "row", justifyContent: "space-between", padding: 12, borderWidth: 2, borderColor: "#1d2a4d", borderRadius: 4 },
+  on: { borderColor: "#2453c9" },
+});
