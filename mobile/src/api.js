@@ -2,7 +2,7 @@ import Constants from "expo-constants";
 
 // The phone can't use "localhost" (that's the phone itself),
 // so this is your Mac's address on the Wi-Fi. Change it if the IP changes.
-export const SERVER = "https://18-208-182-143.sslip.io";
+export const SERVER = "https://54-163-158-142.sslip.io";
 
 export async function api(path, { token, body, method = body ? "POST" : "GET" } = {}) {
   const headers = {};
