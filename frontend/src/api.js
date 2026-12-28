@@ -1,7 +1,7 @@
 
 
 // Backend address
-export const SERVER = "https://18-208-182-143.sslip.io";
+export const SERVER = "https://54-163-158-142.sslip.io";
 
 // One helper for every call to the backend
 export async function api(path, { token, body, method = body ? "POST" : "GET" } = {}) {
